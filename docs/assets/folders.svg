@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="216" viewBox="0 0 480 216" role="img" aria-label="folders">
+<title>folders</title>
+<rect x="0.5" y="0.5" width="479" height="215" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="26" cy="18" r="6" fill="#ff5f57"/>
+<circle cx="46" cy="18" r="6" fill="#febc2e"/>
+<circle cx="66" cy="18" r="6" fill="#28c840"/>
+<text x="240" y="23" text-anchor="middle" fill="#e6edf3" fill-opacity="0.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">folders</text>
+<g font-family="SF Mono, Menlo, Monaco, Consolas, DejaVu Sans Mono, monospace" font-size="14" fill="#e6edf3">
+<text y="71" xml:space="preserve"><tspan x="20.0" fill="#3fb950">❯</tspan><tspan x="28.4"> </tspan><tspan x="36.9" font-weight="700">cd ~/src/acme</tspan></text>
+<text y="91" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" fill="#3fb950">✓</tspan><tspan x="45.3"> work  </tspan><tspan x="104.3" fill-opacity="0.55">unloaded</tspan></text>
+<text y="111" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" fill="#3fb950">✓</tspan><tspan x="45.3"> acme  </tspan><tspan x="104.3" fill-opacity="0.55">+2 vars</tspan></text>
+<text y="151" xml:space="preserve"><tspan x="20.0" fill="#3fb950">❯</tspan><tspan x="28.4"> </tspan><tspan x="36.9" font-weight="700">cd ~</tspan></text>
+<text y="171" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" fill="#3fb950">✓</tspan><tspan x="45.3"> acme  </tspan><tspan x="104.3" fill-opacity="0.55">unloaded</tspan></text>
+<text y="191" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" fill="#3fb950">✓</tspan><tspan x="45.3"> work  </tspan><tspan x="104.3" fill-opacity="0.55">+3 vars · ~1 var · 1 alias</tspan></text>
+</g></svg>
