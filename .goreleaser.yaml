@@ -1,0 +1,59 @@
+version: 2
+
+project_name: pz
+
+builds:
+  - main: ./cmd/pz
+    binary: pz
+    env: [CGO_ENABLED=0]
+    goos: [linux, darwin]
+    goarch: [amd64, arm64]
+    ldflags:
+      - -s -w -X github.com/rayanparsa/pz/internal/cli.Version={{ .Version }}
+
+archives:
+  - formats: [tar.gz]
+    files: [LICENSE, README.md, examples/**/*]
+
+checksum:
+  name_template: checksums.txt
+
+changelog:
+  sort: asc
+
+nfpms:
+  - package_name: pz
+    homepage: https://github.com/rayanparsa/pz
+    description: Switch shell profiles in place, with clean unload.
+    maintainer: Rayan Parsa
+    license: MIT
+    formats: [deb, rpm]
+
+# Needs a rayanparsa/homebrew-tap repo and a HOMEBREW_TAP_TOKEN secret.
+# Skipped while the secret is empty.
+brews:
+  - repository:
+      owner: rayanparsa
+      name: homebrew-tap
+      token: "{{ .Env.HOMEBREW_TAP_TOKEN }}"
+    skip_upload: '{{ if .Env.HOMEBREW_TAP_TOKEN }}false{{ else }}true{{ end }}'
+    homepage: https://github.com/rayanparsa/pz
+    description: Switch shell profiles in place, with clean unload.
+    license: MIT
+    test: |
+      system "#{bin}/pz", "--version"
+
+# Needs an AUR account and an AUR_KEY secret (SSH private key). Skipped
+# while the secret is empty.
+aurs:
+  - name: pz-bin
+    homepage: https://github.com/rayanparsa/pz
+    description: Switch shell profiles in place, with clean unload.
+    maintainers: ["Rayan Parsa"]
+    license: MIT
+    private_key: "{{ .Env.AUR_KEY }}"
+    skip_upload: '{{ if .Env.AUR_KEY }}false{{ else }}true{{ end }}'
+    git_url: ssh://aur@aur.archlinux.org/pz-bin.git
+    package: |
+      install -Dm755 ./pz "${pkgdir}/usr/bin/pz"
+      install -Dm644 ./LICENSE "${pkgdir}/usr/share/licenses/pz/LICENSE"

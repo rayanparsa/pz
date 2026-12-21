@@ -1,0 +1,26 @@
+# Weekly pull requests for new versions of the GitHub Actions (pinned by
+# commit SHA, with the version in a comment) and of the Go modules.
+# A version must be a week old first: a compromised release is usually caught by then.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: gomod
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      modules:
+        patterns: ["*"]
