@@ -13,7 +13,9 @@ builds:
 
 archives:
   - formats: [tar.gz]
-    files: [LICENSE, README.md, examples/**/*]
+    # No version in the name: the README links to releases/latest/download/<name>.
+    name_template: "pz_{{ .Os }}_{{ .Arch }}"
+    files: [LICENSE, README.md, examples/*.yaml, examples/profiles/*]
 
 checksum:
   name_template: checksums.txt
@@ -21,8 +23,13 @@ checksum:
 changelog:
   sort: asc
 
+# A tag like v0.1.0-rc.1 becomes a pre-release.
+release:
+  prerelease: auto
+
 nfpms:
   - package_name: pz
+    file_name_template: "pz_{{ .Os }}_{{ .Arch }}"
     homepage: https://github.com/rayanparsa/pz
     description: Switch shell profiles in place, with clean unload.
     maintainer: Rayan Parsa

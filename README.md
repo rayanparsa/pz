@@ -53,6 +53,16 @@ With pz you switch by name or by folder, `pz status` shows what is active, and `
 
 ## Install
 
+Download the [latest release](https://github.com/rayanparsa/pz/releases/latest). On a Mac with Apple silicon:
+
+```bash
+curl -fsSL https://github.com/rayanparsa/pz/releases/latest/download/pz_darwin_arm64.tar.gz | tar -xz pz
+sudo mkdir -p /usr/local/bin && sudo mv pz /usr/local/bin/
+```
+
+Use `pz_darwin_amd64` on an Intel Mac, and `pz_linux_amd64` or `pz_linux_arm64` on Linux. There are `.deb` and `.rpm`
+packages too, and `checksums.txt` to verify a download. Or build it with Go:
+
 ```bash
 go install github.com/rayanparsa/pz/cmd/pz@latest
 ```

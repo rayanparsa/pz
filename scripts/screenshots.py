@@ -167,7 +167,10 @@ def draw(title, lines):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as bin_dir:
-        subprocess.run(["go", "build", "-o", f"{bin_dir}/pz", "./cmd/pz"], cwd=ROOT, check=True)
+        subprocess.run([
+            "go", "build", "-ldflags", "-X github.com/rayanparsa/pz/internal/cli.Version=dev",
+            "-o", f"{bin_dir}/pz", "./cmd/pz",
+        ], cwd=ROOT, check=True)
         for name, (title, setup, commands) in SCENES.items():
             lines = run(bin_dir, setup, commands)
             (OUT / f"{name}.svg").write_text(draw(title, lines))
