@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime/debug"
 	"strings"
 
 	"github.com/spf13/cobra"
@@ -16,7 +17,23 @@ import (
 )
 
 // Version is set at build time with -ldflags "-X .../cli.Version=...".
-var Version = "dev"
+// go install does not set it: then it is the module version.
+var Version = ""
+
+func init() {
+	if Version == "" {
+		info, _ := debug.ReadBuildInfo()
+		Version = moduleVersion(info)
+	}
+	Version = strings.TrimPrefix(Version, "v")
+}
+
+func moduleVersion(info *debug.BuildInfo) string {
+	if info == nil || info.Main.Version == "" || info.Main.Version == "(devel)" {
+		return "dev"
+	}
+	return info.Main.Version
+}
 
 // Exit codes.
 const (
