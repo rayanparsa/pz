@@ -1,0 +1,45 @@
+# Copy to ~/.pz/config.yaml. Every key is optional.
+version: 1
+
+settings:
+  profiles_dir: ~/.pz/profiles
+  startup: default         # new terminals: default, prompt, notice or none
+  prompt_timeout: 0        # seconds before "prompt" gives up, 0 waits
+  on_leave: restore        # leaving a claimed folder: restore, default or keep
+  quiet: false             # true hides the "✓ loaded" lines
+  trusted_dirs:            # .env files under these need no "pz allow"
+    - ~/work
+  prompt:
+    mode: env              # env: only set $PZ_PROFILE and $PZ_LABEL; ps1: also prefix PS1
+    format: "[{label}] "
+
+profiles:
+  base:
+    shared: true           # loaded under every other profile
+    description: Editor and common aliases
+
+  personal:
+    default: true          # loaded in new terminals
+    description: Personal AWS and local k8s
+
+  acme:
+    description: ACME work account
+    dirs: [~/work/acme]    # loaded when you cd into this folder
+
+  acme-prod:
+    label: PROD            # shorter name for the prompt
+    dirs: [~/work/acme/infra/prod]
+
+  old-client:
+    enabled: false
+
+dotenvs:
+  everywhere: {}           # the rule for folders no other rule claims
+
+  acme:
+    dirs: [~/work/acme]
+    files: [.env, .env.local]   # later files win
+
+  scratch:
+    enabled: false         # never load a .env here
+    dirs: [~/tmp, ~/Downloads]
