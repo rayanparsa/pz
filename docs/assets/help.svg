@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="681" height="1076" viewBox="0 0 681 1076" role="img" aria-label="pz">
+<title>pz</title>
+<rect x="0.5" y="0.5" width="680" height="1075" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="26" cy="18" r="6" fill="#ff5f57"/>
+<circle cx="46" cy="18" r="6" fill="#febc2e"/>
+<circle cx="66" cy="18" r="6" fill="#28c840"/>
+<text x="340" y="23" text-anchor="middle" fill="#e6edf3" fill-opacity="0.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">pz</text>
+<g font-family="SF Mono, Menlo, Monaco, Consolas, DejaVu Sans Mono, monospace" font-size="14" fill="#e6edf3">
+<text y="71" xml:space="preserve"><tspan x="20.0" fill="#3fb950">❯</tspan><tspan x="28.4"> </tspan><tspan x="36.9" font-weight="700">pz</tspan></text>
+<text y="111" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" font-weight="700" fill="#39c5cf">pz</tspan><tspan x="53.7">  Switch shell profiles in place: variables, aliases and functions.  </tspan><tspan x="635.4" fill-opacity="0.55">dev</tspan></text>
+<text y="151" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" fill-opacity="0.55">usage</tspan><tspan x="79.0">  </tspan><tspan x="95.9" fill="#39c5cf">pz &lt;command&gt; [options]</tspan></text>
+<text y="171" xml:space="preserve"><tspan x="20.0">         </tspan><tspan x="95.9" fill="#39c5cf">pz &lt;profile&gt;</tspan><tspan x="197.0">  </tspan><tspan x="213.9" fill-opacity="0.55">same as pz use &lt;profile&gt;</tspan></text>
+<text y="211" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" font-weight="700">switch</tspan></text>
+<text y="231" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">use</tspan><tspan x="79.0">      Switch to a profile. Without a name, pick one.</tspan></text>
+<text y="251" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">add</tspan><tspan x="79.0">      Load a profile on top of the loaded ones.</tspan></text>
+<text y="271" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">off</tspan><tspan x="79.0">      Unload profiles, all of them by default. </tspan><tspan x="475.2" fill-opacity="0.55">(also unload)</tspan></text>
+<text y="291" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">reload</tspan><tspan x="104.3">   Load profiles again after editing them, all by default.</tspan></text>
+<text y="311" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">exec</tspan><tspan x="87.4">     Run one command with a profile, without changing this shell.</tspan></text>
+<text y="331" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">status</tspan><tspan x="104.3">   Show what is loaded in this shell and what it changed.</tspan></text>
+<text y="351" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">current</tspan><tspan x="112.7">  Print the loaded profiles, for prompts and scripts.</tspan></text>
+<text y="391" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" font-weight="700">profiles</tspan></text>
+<text y="411" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">ls</tspan><tspan x="70.6">    List profiles. </tspan><tspan x="230.8" fill-opacity="0.55">(also list)</tspan></text>
+<text y="431" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">new</tspan><tspan x="79.0">   Create a profile and open it in your editor.</tspan></text>
+<text y="451" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">edit</tspan><tspan x="87.4">  Open a profile in your editor.</tspan></text>
+<text y="471" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">show</tspan><tspan x="87.4">  Print a profile&#x27;s file. </tspan><tspan x="306.6" fill-opacity="0.55">(also cat)</tspan></text>
+<text y="491" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">diff</tspan><tspan x="87.4">  Preview which variables a profile would change.</tspan></text>
+<text y="511" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">path</tspan><tspan x="87.4">  Print the path of a profile&#x27;s file.</tspan></text>
+<text y="531" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">cp</tspan><tspan x="70.6">    Copy a profile&#x27;s file.</tspan></text>
+<text y="551" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">mv</tspan><tspan x="70.6">    Rename a profile. </tspan><tspan x="256.0" fill-opacity="0.55">(also rename)</tspan></text>
+<text y="571" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">rm</tspan><tspan x="70.6">    Delete profiles. Asks first.</tspan></text>
+<text y="611" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" font-weight="700">.env</tspan></text>
+<text y="631" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">allow</tspan><tspan x="95.9">  Allow the .env of this folder to load.</tspan></text>
+<text y="651" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">deny</tspan><tspan x="87.4">   Take the approval of this folder&#x27;s .env back and unload it.</tspan></text>
+<text y="691" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" font-weight="700">tool</tspan></text>
+<text y="711" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">init</tspan><tspan x="87.4">      Print the shell integration, for your rc file.</tspan></text>
+<text y="731" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">config</tspan><tspan x="104.3"> </tspan><tspan x="112.7" fill-opacity="0.55">›</tspan><tspan x="121.2">  Edit or check ~/.pz/config.yaml.</tspan></text>
+<text y="751" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">link</tspan><tspan x="87.4">      Sync ~/.pz with a private git repo.</tspan></text>
+<text y="771" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">push</tspan><tspan x="87.4">      Commit profile and config changes and push them.</tspan></text>
+<text y="791" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">pull</tspan><tspan x="87.4">      Get profile and config changes from the repo.</tspan></text>
+<text y="811" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">git</tspan><tspan x="79.0">       Run any git command in ~/.pz.</tspan></text>
+<text y="851" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" font-weight="700">options</tspan></text>
+<text y="871" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">-h, --help</tspan><tspan x="138.0">     help for pz</tspan></text>
+<text y="891" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">-v, --version</tspan><tspan x="163.3">  version for pz</tspan></text>
+<text y="931" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" font-weight="700">get started</tspan></text>
+<text y="951" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">pz new work</tspan><tspan x="146.4">  </tspan><tspan x="163.3" fill-opacity="0.55">create a profile and open it in your editor</tspan></text>
+<text y="971" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">pz work</tspan><tspan x="112.7">      </tspan><tspan x="163.3" fill-opacity="0.55">load it</tspan></text>
+<text y="991" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">pz status</tspan><tspan x="129.6">    </tspan><tspan x="163.3" fill-opacity="0.55">see what it changed</tspan></text>
+<text y="1011" xml:space="preserve"><tspan x="20.0">    </tspan><tspan x="53.7" fill="#39c5cf">pz off</tspan><tspan x="104.3">       </tspan><tspan x="163.3" fill-opacity="0.55">put everything back</tspan></text>
+<text y="1051" xml:space="preserve"><tspan x="20.0">  </tspan><tspan x="36.9" fill="#39c5cf">pz &lt;command&gt; --help</tspan><tspan x="197.0">  </tspan><tspan x="213.9" fill-opacity="0.55">for the options of a command</tspan></text>
+</g></svg>

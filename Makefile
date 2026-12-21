@@ -2,7 +2,7 @@ BIN     := bin/pz
 VERSION ?= $(shell git describe --tags --always --dirty 2>/dev/null || echo dev)
 LDFLAGS := -s -w -X github.com/rayanparsa/pz/internal/cli.Version=$(VERSION)
 
-.PHONY: all build install test e2e e2e-bash e2e-zsh lint clean
+.PHONY: all build install test e2e e2e-bash e2e-zsh lint screenshots clean
 
 all: build
 
@@ -23,6 +23,10 @@ e2e-bash e2e-zsh: e2e-%: build
 
 lint:
 	golangci-lint run
+
+# The images of the README, drawn from the real output of pz.
+screenshots:
+	python3 scripts/screenshots.py
 
 clean:
 	rm -rf bin dist
